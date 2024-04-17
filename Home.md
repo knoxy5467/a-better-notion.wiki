@@ -1,3 +1,5 @@
 Welcome to the a-better-notion wiki!
 
 In this Wiki you will find usage guides and administation guides
+
+[[Installation]]
