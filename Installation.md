@@ -3,6 +3,7 @@ Have docker installed and running.
 Make sure that port 5432 and 8080 are unused.
 
 Open terminal on your desired code editor and do the following:
+
 Run Database: 
 ```
 cd server/database
