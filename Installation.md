@@ -33,8 +33,9 @@ cd ./target/release
 ./server
 ```
 
-Run server:
+Run client:
 ```
+# new terminal
 cd ./target/release
 ./client
 ```
