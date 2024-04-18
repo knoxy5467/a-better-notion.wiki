@@ -1,9 +1,11 @@
+# Prerequisites
 Have docker installed and running.
 
 Make sure that port 5432 and 8080 are unused.
 
-Open terminal on your desired code editor and do the following:
+# Run server and client
 
+## Running with cargo
 Run Database: 
 ```
 cd server/database
@@ -18,8 +20,7 @@ Run Client:
 cargo run -p client
 ```
 
-Additionally, you can build the client or server and utilize the executables with
-
+## Running with binaries
 ```
 cargo build --release
 ```
