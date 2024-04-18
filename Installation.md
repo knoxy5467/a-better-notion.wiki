@@ -25,7 +25,7 @@ cargo build --release
 ```
 The executables will be located at `./target/release`
 
-Each of the executables require having a `Server.toml` in the same directory at execution, this is the settings file. This will automatically be created if it does not already exist - configure the server port by editing the .toml file
+Each of the executables require having a `Server.toml` in the same directory at execution, this is the settings file. This will automatically be created if it does not already exist - configure the server port/IP by editing Server.toml.
 
 Run server:
 ```
