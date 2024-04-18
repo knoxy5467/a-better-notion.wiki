@@ -17,11 +17,23 @@ Run Client:
 cargo run -p client
 ```
 
-aditionally you can build the client or server and utilize the executables:
+Additionally, you can build the client or server and utilize the executables with
 
 ```
 cargo build --release
 ```
-the executables will be located at `./target/release`
+The executables will be located at `./target/release`
 
-each of the executables require having a `Server.toml` in the same directory at execution, this is the settings file.
+Each of the executables require having a `Server.toml` in the same directory at execution, this is the settings file. This will automatically be created if it does not already exist.
+
+Run server:
+```
+cd ./target/release
+./server
+```
+
+Run server:
+```
+cd ./target/release
+./client
+```
