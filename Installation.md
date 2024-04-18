@@ -40,3 +40,8 @@ Run client:
 cd ./target/release
 ./client
 ```
+
+## Server Configuration
+ - Edit the `hosts` array in Server.toml to set the IP / port
+ - If running with cargo, Server.toml will be in the project root directory
+ - If running with binaries, Server.toml will be in the same directory as the binaries
