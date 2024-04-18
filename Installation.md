@@ -42,6 +42,11 @@ cd ./target/release
 ```
 
 ## Server Configuration
- - Edit the `hosts` array in Server.toml to set the IP / port
+ - Edit the `hosts` array in Server.toml to set the IP / port. Recommended is: 
+```
+hosts = [
+    ["127.0.0.1", 8080]
+]
+```
  - If running with cargo, Server.toml will be in the project root directory
  - If running with binaries, Server.toml will be in the same directory as the binaries
