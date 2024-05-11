@@ -26,7 +26,7 @@ cargo build --release
 ```
 The executables will be located at `./target/release`
 
-Each of the executables require having a `Server.toml` in the same directory at execution, this is the settings file. This will automatically be created if it does not already exist - configure the server port/IP by editing Server.toml.
+Running the executables will create a file `.abn_settings/Settings.toml` relative to the working directory. This file can be edited to specify the server IP, the port, and the database address.
 
 Run server:
 ```
@@ -42,7 +42,7 @@ cd ./target/release
 ```
 
 ## Server Configuration
- - Edit the `hosts` array in Server.toml to set the IP / port. Recommended is: 
+ - Edit the `hosts` array in .abn_settings/Settings.toml relative to the working directory from where your server is being ran to set the IP / port. If running via double-clicking in mac finder, the working directory will be `~`. In this case, settings would be located at `~/.abn_settings/Settings.toml`
 ```
 hosts = [
     ["127.0.0.1", 8080]
